@@ -1,0 +1,19 @@
+body{
+    background-color: linear-gradient(to right, deeppink, yellow);
+    background-size: 400% 400%;
+    animation-name: change-background;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes change-background{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}

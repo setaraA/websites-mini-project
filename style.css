@@ -1,0 +1,46 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.header{
+    height: 550px;
+    background-image:url(images/image15\ \(4\).jpeg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: black;
+    padding-top: 35px;
+}
+
+.header .nav_list{
+    list-style-type: none;
+    text-align: center;
+}
+
+.header .nav_list .nav_item{
+    display: inline-block;
+    padding: 15px;
+}
+
+.header .nav_list .nav_item:hover{
+    color:white;
+    background-color: pink;
+}
+
+.header h1{
+    padding-left: 30px;
+}
+
+.header h1 span{
+    color: pink;
+}
+
+.header #p1{
+    padding-top: 50px;
+}
+
+.header #off{
+    color:  rgb(194, 117, 155);
+}
